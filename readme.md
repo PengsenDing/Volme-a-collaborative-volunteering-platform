@@ -65,7 +65,7 @@ Sign in as Volunteer Alice Gaby:
 
 ## Contributors
 Name:
-- Shuaiwei YU
-- Xufan Lu
 - Pengsen Ding
+- Xufan Lu
+- Shuaiwei Yu
 - Yuyang Cao
